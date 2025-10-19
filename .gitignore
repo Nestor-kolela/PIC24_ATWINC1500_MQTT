@@ -1,0 +1,10 @@
+*.o
+*.a
+*.hex
+*.elf
+*.d
+*.map
+.generated_files
+nbproject
+motorbench
+dist
